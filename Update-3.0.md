@@ -350,25 +350,81 @@
     - Added `+25%` ground attack
 
 #### Navy Spirit
-##### 20 XP
-- Signals Training - added +10% positioning, added +10% coordination
-- Grand Fleet - +20% → +100% -. ironside and tactician xp gain, added +5% capital ship attack
-- Convoy Warfare - +20% → +100% -. seawolf and blockade runner xp gain, added +5% submarine attack
-- Integrated Air Arm - +20% → +100% -. air controller and fleet protector, added +20% carrier attack
+##### Spirit of Naval Academy
+- Signals Training:
+    - Added `+10%` positioning
+    - Added `+10%` coordination
+- Grand Fleet:
+    - Increased ironside and tactician XP gain `+20% → +100%`
+    - Added `+5%` capital ship attack
+- Convoy Warfare:
+    - Increased seawolf and blockade runner XP gain `+20% → +100%`
+    - Added `+5%` submarine attack
+- Integrated Air Arm:
+    - Increased air controller and fleet protector XP gain `+20% → +100%`
+    - Added `+20%` carrier attack
 
-##### 35 XP
-- Naval Refit Yards - +15% → +25% ship repair speed
-- Global Presence - +20% → +25% battleship and cruiser research speed, added -10% visibility, added -25% naval attrition, added +10% capital ship attack, removed heavy hull design cost
-- Submarine Primacy -  added +25% submarine combat xp gain, +20% → +25% submarine research speed, added +20% sub retreat speed, added +10% submarine attackm removed submarine design cost
-- Mobile Force - +20% → +25% carrier research speed, added +50% xp gain for the traits,added  +25% naval air attack/targetubg/agility from carriers, added +25% sortie efficency, removed carrier design cost
+##### Spirit of the Navy
+- Naval Refit Yards increased ship repair speed `+15% → +25%`
+- Global Presence:
+    - Increased battleship and cruiser research speed `+20% → +25%`
+    - Added `-10%` visibility
+    - Added `-25%` naval attrition
+    - Added `+10%` capital ship attack
+    - Removed heavy hull design cost
+- Submarine Primacy:
+    - Added `+25%` submarine combat XP gain
+    - Increased submarine research speed `+20% → +25%`
+    - Added `+20%` sub retreat speed
+    - Added `+10%` submarine attack
+    - Removed submarine design cost
+- Mobile Force:
+    - Increased carrier research speed `+20% → +25%`
+    - Added `+50%` XP gain for carriers
+    - Added `+25%` naval air attack, targetting, and agility from carriers
+    - Added `+25%` sortie efficiency
+    - Removed carrier design cost
 
-##### 50 XP
-- Surprise Attacks - removed retreat after initial combat buffs, added +50% naval invasion speed, added +30% coordination, added -20% enemy retreat chance, added +50% ships at start of battle, no longer locked behind base strike
-- Efficient Communications - added +15% fleet coordination, +15% → +20% positioning, added -25% invasion preparation time, added +25% naval invasion speed
-- Surface Raiders - +20% → +25% screening without ships, +10% → +25% retreat speed and decision chance, added +30% convoy raiding efficiency, added +15% capital ship attack, added -20% submarine attack and retreat speed
-- Decisive Battle - added +25% attack and defense for all ships, added -10% convoy escort efficiency, added -20% convoy retreat speed, removed +10% hit chance, -10% → -25% retreat speed and chance, added +10% screening efficiency, added -25% strike force movement org loss, added +5% attack when with pride of fleet 
-- Inclement Weather Experience - now locked behind base strike, -40% → -50% bad weather penalty, added -25% accident chance, added +25% sortie efficiency, added +20% spotting speed
-- Brave Commanders - added +10% damage, -5% → -15% retreat chance, 15% → 25% critical score chance, added +10% critical receiver chance, added +50% morale
+##### Spirit of Naval Command
+- Surprise Attacks:
+    - Removed retreat after initial combat buffs
+    - Added `+50%` naval invasion speed
+    - Added `+30%` coordination
+    - Added `-20%` enemy retreat chance
+    - Added `+50%` ships at the start of the battle
+    - No longer locked behind base strike
+- Efficient Communications:
+    - Added `+15%` fleet coordination
+    - Increased positioning `+15% → +20%`
+    - Added `-25%` invasion preparation time
+    - Added `+25%` naval invasion speed
+- Surface Raiders:
+    - Increased screening without ships `+20% → +25%`
+    - Increased retreat speed and decision chance `+10% → +25%`
+    - Added `+30%` convoy raiding efficiency
+    - Added `+15%` capital ship attack
+    - Added `-20%` submarine attack and retreat speed
+- Decisive Battle:
+    - Added `+25%` attack and defense for all ships
+    - Added `-10%` convoy escort efficiency
+    - Added `-20%` convoy retreat speed
+    - Removed `+10%` hit chance-
+    - Increased retreat speed and chance `10% → -25%`
+    - Added `+10%` screening efficiency
+    - Added `-25%` strike force movement org loss
+    - Added `+5%` attack when with pride of the fleet 
+- Inclement Weather Experience:
+    - Now locked behind the base strike
+    - Decreased bad weather penalty `-40% → -50%`
+    - Added `-25%` accident chance
+    - Added `+25%` sortie efficiency
+    - Added `+20%` spotting speed
+- Brave Commanders:
+    - Added `+10%` damage
+    - Decreased retreat chance `-5% → -15%`
+    - Increased critical score chance `15% → 25%`
+    - Added `+10%` critical receiver chance
+    - Added `+50%` morale
 
 #### Tank Designer
 - Removed all dismantle costs
