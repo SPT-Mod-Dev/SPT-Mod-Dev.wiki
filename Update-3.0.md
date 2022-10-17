@@ -1,29 +1,31 @@
 # Saving Private Tryin' Historical MP MOD V.3.0.0
-
+***
 ### 3.0.0 - By Blood Alone Update
 
-- Xp cap changed 500 -> 1000
-- Xp cost to change battalion set to 0
+- XP cap increased `500 → 1000`
+- Division template XP cost removed:
+  - Battalion `5 → 0`
+  - Support company `10 → 0`
 - Ahistorical focus paths of playable countries have been hidden
 - Added 50% more building slots in each state
 - Added impassable terrain around Gibraltar
-- Removed adapatable trait
-- Removed mine and sub 3/4 research
+- Removed adaptable trait
+- Removed mine research
 - Removed mine laying/sweeping technology focuses 
 - Hid ahistorical political advisors
-- Nerfed air production continuous -10% -> -5%
-- Total Mobilisation can only be selected it Germany is at war with Soviet Union (Japan is an exception)
-- Set agency upgrade cost to 0
+- Nerfed air production continuous focus `-10% → -5%`
+- Total Mobilisation can only be selected if Germany is at war with the Soviet Union (Japan is an exception)
+- Set agency upgrade cost to `0`
 - Made Finland AI always refuse Soviet's ultimatum
-- First land, navy and air doctrine cost set to 0
-- Increased special force min cap 24 -> 64 battalions
+- First land, navy, and air doctrine cost removed `100 → 0`
+- Increased special forces battalion minimum cap `24 → 64`
 - Removed some ahistorical event options
-- Added 50 width training division to each player
+- Added 50-width training division to each player
 - Researched basic trains for all players
 - Removed all starting guarantees
 - Moved #1143 and #12764 provinces into "Matrouh"(#452) state
 - Moved #1060 and #11951 provinces into "Cyrenaica"(#663) state
-- Changed refinery IC cost 14500 -> 10800
+- Changed refinery IC cost `14500 → 10800`
 - Tripled the cost of all plane airframes
 - Replaced civil war when grand council get total control with -50% stability
 - Removed Blueprint Stealing operations
@@ -311,4 +313,4 @@
 - Dozer blades - +1 -> +1.5 ic cost, added +2 defense, added +2.5% hardness, added -10% max speed
 - Auto loader - +2.5 -> +3 ic cost, +4 -> +6 breakthrough, removed +4 defense, +25% soft and hard attack
 - Easy maintenance - +10% -> +20% reliability
-- Additional machine guns - +2 -> +1 defense, +0.5 -> +0.75 ic cost
+- Additional machine guns - +2 -> +1 defense, +0.5 -> +0.75 ic cost> 
