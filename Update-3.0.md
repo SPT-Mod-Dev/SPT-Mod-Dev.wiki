@@ -96,12 +96,14 @@
 - Nepal has been annexed and cored into British Raj
 
 #### Romania
-- Carol's empty accounts for Romania in the fascist path now last 60 days (previously 360 days)
+- "King Carol's Empty Accounts" spirit days reduced `360 → 60`
 
 #### Soviet Union
-- Claim Bessarabia and Secure Leningrad are now 7 day focuses 
-- Turkish straits event gives Russia 10% war support (so it can do War Economy much earlier)
-- Invade iran focus can only be picked when WW2 has begun
+- Some focus days have been reduced:
+    - "Claim Bessarabia" `70 → 7`
+    - "Secure Leningrad" `70 → 7`
+- "Turkey Seizes Control Over the Bosporus" event added war support for the Soviet Union increased `5% → 10%`
+- Invade Iran focus can only be picked when World War 2 has begun
 
 #### Italy
 - Italian oil focuses give a bit more oil
