@@ -220,22 +220,52 @@
 #####  Spirit of the Academy
 - Meticulous Preparation added `+7.5%` max planning bonus
 - Engineering Schools:
-    - Added `+10%` entrenchment speed
-    - Added `+10%` max entrenchment, 
+    - Added `+15%` entrenchment speed
+    - Added `+5%` max entrenchment
     - Increased Engineer XP gain `+20% → +100%`
     - Increased Fortress Buster and Scavenger XP Gain `+10% → +50%`
 - Political Loyalty increased military leader cost reduction buff `-50% → -90%`
 
 ##### Spirit of the Army
-- Professional Officer Corps - -5% -> -10% doctrine cost
-- Elevated Engineering Corps - removed 50% xp gain towards engineer trait,added 10% max entrenchment, 20% -> 100% railway gun bombardment bonus 
-- Proper Heritage - added +25% recon, +5% -> +45% cavalry attack, added +50% cavalry defense, removed supply on core territory bonus 
-- State Serves the Military - added -25% army advisor cost
-- Tip of the Spear - +10 -> +20 naval invasion capacity, added +5% land night attack, added -10% special forces cap limit, removed special forces design cost factor, +24 -> +72 supply grace, removed max planning, +20% -> +25% naval invasion planning speed
-- Overwhelming Firepower - +25% -> +100% artillery experience gain, added +5% breakthrough, added +15% artillery attack, added +5% supply consumption, removed design cost factors
-- Motorization Drive - added +15% motorised attack/defense,added +10% mechanised attack/defense, added +20% supply truck attrition, added +5% breakthrough, +10% -> +25% motorised/mechanised experience gain, removed design cost factors
-- Ideological Loyalty - -20% -> -25% encirclement penalty, added +20% division recovery rate
-- Quick Improvisation - -20% -> -25% commander ability cost, +20% -> 25% command power gain, +20% -> +50% planning speed
+- Professional Officer Corps doctrine cost reduction increased `-5% → -10%`
+- Elevated Engineering Corps:
+    - Removed `+50%` XP gain towards Engineer trait
+    - Added `+10%` max entrenchment
+    - Increased railway gun bombardment bonus `5% → 100%`
+- Proper Heritage:
+    - Added `+25%` recon bonus
+    - Increased Cavalry attack `+5% -> +50%`
+    - Added `+50%` cavalry defense
+    - Removed supply on core territory bonus 
+- State Serves the Military added army advisor cost reduction `-25%`
+- Tip of the Spear:
+    - Increased naval invasion capacity `+10 → +20`
+    - Added `+5`% land night attack
+    - Added `-10%` special forces cap limit
+    - Removed special forces design cost factor
+    - Increased supply grace period `+24 → +72`
+    - Removed max planning
+    - Increased naval invasion planning speed `+20% → +25%`
+- Overwhelming Firepower:
+    - Increased artillery experience gain `+10% → +100%`
+    - Added `+5%` breakthrough
+    - Added `+15%` artillery attack
+    - Added `+5%` supply consumption
+    - Removed design cost factors
+- Motorization Drive:
+    - Added `+15%` motorised attack & defense
+    - Added `+10%` mechanised attack & defense
+    - Added `+20%` supply truck attrition
+    - Added `+5%` breakthrough
+    - Increased motorized & mechanized experience gain `+10% → +25%`
+    - Removed design cost factors
+- Ideological Loyalty:
+    - Reduced encirclement penalty `-20% → -25%`
+    - Added `+20%` division recovery rate
+- Quick Improvisation:
+    - Reduced command ability cost factor `-20% → -25%`
+    - Increased command power gain factor `+20% → 25%`
+    - Increased planning speed factor `+20% → +50%`
 
 ##### 50 XP
 - Aggressive Reconnaisance - 15% -> 50% reconaissance, +100% -> +200% infiltration assault pick chance, 15% -> 50% intel from combat, added +10% land night attack, added +10% terrain penalty reduction, added +10% supply consumption
