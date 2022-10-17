@@ -218,16 +218,19 @@
 
 #### Army Spirit
 #####  Spirit of the Academy
-- Meticulous Preparation added `+7.5%` max planning bonus
+- Meticulous Preparation
+    - Added `+7.5%` max planning bonus
 - Engineering Schools:
     - Added `+15%` entrenchment speed
     - Added `+5%` max entrenchment
     - Increased Engineer XP gain `+20% → +100%`
     - Increased Fortress Buster and Scavenger XP Gain `+10% → +50%`
-- Political Loyalty increased military leader cost reduction buff `-50% → -90%`
+- Political Loyalty:
+    - Increased military leader cost reduction buff `-50% → -90%`
 
 ##### Spirit of the Army
-- Professional Officer Corps doctrine cost reduction increased `-5% → -10%`
+- Professional Officer Corps:
+    - Increased doctrine cost reduction `-5% → -10%`
 - Elevated Engineering Corps:
     - Removed `+50%` XP gain towards Engineer trait
     - Added `+10%` max entrenchment
@@ -237,7 +240,8 @@
     - Increased Cavalry attack `+5% → +50%`
     - Added `+50%` cavalry defense
     - Removed supply on core territory bonus 
-- State Serves the Military added army advisor cost reduction `-25%`
+- State Serves the Military:
+    - Added army advisor cost reduction `-25%`
 - Tip of the Spear:
     - Increased naval invasion capacity `+10 → +20`
     - Added `+5`% land night attack
@@ -315,7 +319,8 @@
 - Dive Bombing:
     - Increased CAS research speed `+5% → +25%`
     - Added `+25%` naval bomber research speed
-- Material Destruction added tactical bomber research speed `+5% → +25%`
+- Material Destruction:
+    - Added tactical bomber research speed `+5% → +25%`
 - Industrial Destruction:
     - Increased strategic bomber research speed `+5% → +25%`
     - Added `+25%` tactical bomber research speed
@@ -429,7 +434,8 @@
 #### Tank Designer
 - Removed all dismantle costs
 ##### Upgrades
-- Decreased engine upgrade reliability `-1.5% → -2.5%`
+- Engine upgrade:
+    - Decreased reliability `-1.5% → -2.5%`
 - Armour upgrade:
     - Added `+1` chromium and `+1` steel for 10+ levels
     - Added `+2` chromium and `+1` steel for 15+ levels
@@ -459,19 +465,22 @@
     - Increased max speed `+0.5 → +2`
     - Increased max speed factor `+25% → +40%`
 ##### Armour
-- Riveted armour removed `-20%` IC cost
+- Riveted armour:
+    - Removed `-20%` IC cost
 - Welded armour:
     - Increased breakthrough `+2 → +3`
     - Increased defense `+2 → +3`
     - Added `+10%` build cost
     - Decreased armor value `+40% → +25%`
 ##### Suspension
-- Bogie suspension added `+0.5` ic cost
+- Bogie suspension:
+    - Added `+0.5` ic cost
 - Interleaved suspension:
     - Increased IC cost `+1 → +1.5`
     - Increased breakthrough `+4 → +10`
     - Removed conversion from torsion bar
-- Wheeled suspension added `+50%` speed,
+- Wheeled suspension:
+    - Added `+50%` speed,
 - Half-track suspension:
     - Added `+0.25` build cost
     - Added `+25%` max speed factor
@@ -514,8 +523,11 @@
     - Decreased IC cost `+12 → +10`
     - Increased max speed `-0.5 → -0.2`
     - Decreased breakthrough `+35 → +24`
-    - Added `+20%` soft and hard attack
-- Modern turret added `+15%` soft and hard attack
+    - Added `+20%` soft attack 
+    - Added `+20%` hard attack
+- Modern turret:
+    - Added `+15%` soft attack
+    - Added `+15%` hard attack
 ##### Cannons
 - Heavy MG:
     - Increased soft attack `+5 → +12`
@@ -679,7 +691,8 @@
     - Decreased tungsten cost `+5 → +3`
     - Increased chromium cost `+2 → +4`
 ##### Modules
-- Radio increased breakthrough `+15% → +25%`
+- Radio:
+    - Increased breakthrough `+15% → +25%`
 - Radio 2:
     - Increased breakthrough `+30% → +50%`
     - Increased defense `+45% → +50%`
@@ -693,14 +706,56 @@
     - Removed `+1` breakthrough
     - Added `+3` defense
     - Reduced reliability `-5% → -7.5%`
-- Secondary small cannon - +3 → +6 hard attack, +2 → +4 ic cost, -0.25 → -0.3 max speed, -10% → -15% reliability, removed 2breakthrough, -5% → -10% armour
-- Sloped armour - +10 → +1 xp cost
-- Stabiliser - +2 → +2.5 ic cost, +5 → +7.5 breakthrough, added +3 soft and hard attack
-- Smoke launcher - +0.5 → +0.25 ic cost, +2 → +5 defense, +1 → +2 breakthrough, -10% → -5% reliability, removed +2 breakthrough,removed +4 defense, added +10% soft and hard attack, added -10% defense and breakthrough
-- Wet ammo storage - +1 → +1.5 ic cost, -10% soft and hard attack
-- Squeezebore adapter - added +5% hard attack, added -5% soft attack
-- Armour skirts - +2 → +5 armour, +3 → +2 breakthrough, +0.5 → +2 ic cost, added +3 defense, added +5% hardness
-- Dozer blades - +1 → +1.5 ic cost, added +2 defense, added +2.5% hardness, added -10% max speed
-- Auto loader - +2.5 → +3 ic cost, +4 → +6 breakthrough, removed +4 defense, +25% soft and hard attack
-- Easy maintenance - +10% → +20% reliability
-- Additional machine guns - +2 → +1 defense, +0.5 → +0.75 ic cost> 
+- Secondary small cannon:
+    - Increased hard attack `+3 → +6`
+    - Increased IC cost `+2 → +4`
+    - Decreased max speed `-0.25 → -0.3`
+    - Decreased reliability `-10% → -15%`
+    - Removed `+2` breakthrough
+    - Decreased armor `-5% → -10%`
+- Sloped armour reduced XP cost  `+10 → +1`
+- Stabiliser:
+    - Increased IC cost `+2 → +2.5`
+    - Increased breakthrough `+5 → +7.5`
+    - Added `+3` soft attack
+    - Added `+3` hard attack
+- Smoke launcher:
+    - Decreased IC cost `+0.5 → +0.25`
+    - Increased defense `+2 → +5`
+    - Increased breakthrough `+1 → +2`
+    - Increased reliability `-10% → -5%`
+    - Removed `+2` breakthrough
+    - Removed `+4` defense
+    - Added `+10%` soft attack
+    - Added `+10%` hard attack
+    - Added `-10%` defense
+    - Added `-10%` breakthrough
+- Wet ammo storage:
+    - Increased IC cost `+1 → +1.5`
+    - Added `-10%` soft attack
+    - Added `-10%` hard attack
+- Squeezebore adapter:
+    - Added `+5%` hard attack
+    - Added `-5%` soft attack
+- Armour skirts:
+    - Increased armor `+2 → +5`
+    - Decreased breakthrough `+3 → +2`
+    - Increased IC cost `+0.5 → +2`
+    - Added `+3`
+    - Added `+5%` hardness
+- Dozer blades: 
+    - Increased IC cost `+1 → +1.5`
+    - Added `+2` defense
+    - Added `+2.5%` hardness
+    - Added `-10%` max speed
+- Autoloader:
+    - Increased IC cost `+2.5 → +3`
+    - Increased breakthrough `+4 → +6`
+    - Removed `+4` defense
+    - Added `+25%` soft attack
+    - Added `+25%` hard attack
+- Easy maintenance:
+    - Increased reliability `+10% → +20%`
+- Additional machine guns
+    - Decreased defense `+2 → +1`
+    - Increased IC cost `+0.5 → +0.75`
