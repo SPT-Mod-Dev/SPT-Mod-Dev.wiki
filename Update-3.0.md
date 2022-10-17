@@ -429,8 +429,13 @@
 #### Tank Designer
 - Removed all dismantle costs
 ##### Upgrades
-- Engine upgrade - -1.5% → -2.5% reliability
-- Armour upgrade - added +1 chromium and +1 steel for 10+ levels, added +2 chromium and +1 steel for 15+, -1.5% → -2.5% reliability, +8.5% → +5% armour, removed +1.25 breakthrough
+- Decreased engine upgrade reliability `-1.5% → -2.5%`
+- Armour upgrade:
+    - Added `+1` chromium and `+1` steel for 10+ levels
+    - Added `+2` chromium and `+1` steel for 15+ levels
+    - Decreased reliability per level `-1.5% → -2.5%`
+    - Decreased armor per level `+8.5% → +5%`
+    - Removed `+1.25` breakthrough per level
 ##### Engines
 - Gasoline engine - +1 → +1.5 ic cost, +2 → +3 fuel consumption, +0.5 → +1 max speed, +15% → +20% max speed, -10% reliability
 - Diesel engine - +2 → +1.5 fuel consumption, +25% → +15% reliability
