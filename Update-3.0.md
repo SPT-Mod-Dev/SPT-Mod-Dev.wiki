@@ -66,7 +66,7 @@
     - "New Zealand Manpower Act" recruitable population factor increased `7% → 10%`
 - Slight buff to some focuses:
     - "New Zealand Steel" steel reward increased `10 → 24`
-    - "Taranaki Oil` oil reward increased `5 → 12`
+    - "Taranaki Oil" oil reward increased `5 → 12`
     - 2NZEF focus ups your conscription by `1` now along with the vanilla buff it gives
 
 #### South Africa
