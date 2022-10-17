@@ -6,6 +6,7 @@
 - Division template XP cost removed:
   - Battalion `5 → 0`
   - Support company `10 → 0`
+  - New Battalion type `25 → 0`
 - Ahistorical focus paths of playable countries have been hidden
 - Added 50% more building slots in each state
 - Added impassable terrain around Gibraltar
@@ -216,12 +217,16 @@
 - "Strike On The Southern Resource Area" focus has been removed
 
 #### Army Spirit
-#####  20 XP
-- Meticulous Preparation - +10% -> +7.5% max planning 
-- Engineering Schools - unlockable via grand battleplan, +5% -> +10% entrenchment speed and max entrenchment, +20% -> +100% engineer xp gain, +100% -> +50% fortress buster and scavenger xp gain, added +15% entrenchment speed, added +5% max entrenchment
-- Political Loyalty - -50% -> -90% military leader cost
+#####  Spirit of the Academy
+- Meticulous Preparation added `+7.5%` max planning bonus
+- Engineering Schools:
+    - Added `+10%` entrenchment speed
+    - Added `+10%` max entrenchment, 
+    - Increased Engineer XP gain `+20% → +100%`
+    - Increased Fortress Buster and Scavenger XP Gain `+10% → +50%`
+- Political Loyalty increased military leader cost reduction buff `-50% → -90%`
 
-##### 35 XP
+##### Spirit of the Army
 - Professional Officer Corps - -5% -> -10% doctrine cost
 - Elevated Engineering Corps - removed 50% xp gain towards engineer trait,added 10% max entrenchment, 20% -> 100% railway gun bombardment bonus 
 - Proper Heritage - added +25% recon, +5% -> +45% cavalry attack, added +50% cavalry defense, removed supply on core territory bonus 
