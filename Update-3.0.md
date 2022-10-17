@@ -106,21 +106,23 @@
 - Invade Iran focus can only be picked when World War 2 has begun
 
 #### Italy
-- Italian oil focuses give a bit more oil
-- Removed the bypass from Ethiopian War Logistics focus 
-- Navy focuses are now 35 days
-- Italy has been given a decision which boosts supply hub and railway construction speed for 6 months if they control Libya and Matrouh
-- Added a decision to increase compliance by 80 in the occupied territories of yugoslavia
+- "Prospect For Oil" oil reward increased `8 → 24`
+- "Libyan Refineries" oil reward increased `4 → 12`
+- "Albanian Oil" oil reward increased `2 → 16`
+- Removed the bypass from "Ethiopian War Logistics" focus 
+- All navy branch focus days have been reduced `70 → 35`
+- Italy has been given a decision that boosts supply hub and railway construction speed for 6 months if they control Libya and Matrouh
+- Added a decision to increase compliance by `80` in the occupied territories of Yugoslavia
 
 #### Hungary
-- Secret Rearmament gives Early Mobilisation
-- Some National focus days have been reduced:
-    - Synthetic Industry 70 -> 35
-    - War Games 70 -> 35
-    - Theoretical Air Efforts 70 -> 35
+- "Secret Rearmament" focus gives Early Mobilisation
+- Some focus days have been reduced:
+    - "Synthetic Industry" `70 → 35`
+    - "War Games" `70 → 35`
+    - "Theoretical Air Efforts" `70 → 35`
 - "Claim Overlordship Over Slovakia" can be done if Slovakia exists
 - "Claim Overlordship Over Slovakia" gives Hungary Slovakia as cores only if Germany agrees
-- "Strengthen the Fascists" spirit daily fascism has been increased +0.03 -> +0.05
+- "Strengthen the Fascists" spirit daily fascism has been increased `+0.03 → +0.05`
 
 #### China
 - Sinkiang, Xibei San Ma, Communist China, Shanxi, Yunnan, Guangxi Clique has been annexed and cored into China
@@ -137,15 +139,16 @@
 - Tibet & Bhutan has been merged into Himalayan Trade Federation (Neutral Trade Nation)
 
 #### Germany
-- Added Llapland event which grants germany resource rights to Llapland if they control oslo
+- Added Lapland event which grants Germany resource rights to Lapland if they control Oslo
 - Befriend Turkey focus removed from the focus tree
-- USSR wargoal focus now takes 14 days
-- Befriend Japan takes 7 days 
-- Rudolf Hess now gives +25% political power instead of 15%
-- Jaegernotprogramm for is now constantly visible, lasts 1 year (90 days in vanilla) and only requires you to be at war
+- Some focus days have been reduced:
+    - "War with USSR" `70 → 14`
+    - "Befriend Japan" `70 → 7`
+- Rudolf Hess political power bonus increased `+15% → +25%`
+- Jaegernotprogramm is now constantly visible, duration increased `90 → 365`, and only requires you to be at war
 
 #### USA
-- Added event when Greenland caps which transfers control to USA from Denmark
+- Added event when Denmark capitulates, Greenland gets transferred to USA
 
 #### Siam
 - Added decision and corresponding event chain for Siam requesting Indochina from Japan
@@ -157,19 +160,19 @@
 - Removed Anti-German military spirit 
 
 #### Mexico
-- Mexico gets the bank instead of just unlocking it with the focus
+- "National Bank" focus now gives "Banco de Mexico" spirit instead of just unlocking it
 - Wargoal option removed from Mexican nationalization of oil events
 - Added event to object to Anschluss
 
 #### France
-- Gets the humble appeaser with Buy time focus instead of just unlocking it
+- "Buy Time" focus gives the humble appeaser instead of just unlocking it
 - Gets the Free French focus tree upon capitulation
-- 20 -> 100 army xp from Support the Finns focus
+- "Support the Finns" focus XP reward increased `20 → 100`
 
 #### Vichy France
 - Removed options to form Vichy France
 
-#### Manchuko
+#### Manchukuo
 - Manchukuo starts with Mengukuo annexed and the focus to annex it removed
 - Manchurian focus to core China has been removed, Manchukuo gets cores on China via "Obedience" focus 
 - Manchukuo's low legitimacy can be fully removed by taking the "Chinese leadership" focus
@@ -177,27 +180,40 @@
 
 #### UK
 - Can develop New Zealand without developing Australia now
-- Some focuses shortened from 70 to 56, 35, 28 and 14 days
+- Some focus days have been reduced:
+    - "Crypto Bomb" `70 → 14`
+    - "Vanguard" `70 → 28`
+    - "Fortify the Rock" `70 → 35`
+    - "Protect Suez" `70 → 35`
+    - "Fortify Malta" `70 → 35`
+    - "Sanction Japan" `70 → 35`
+    - "The Singapore Strategy" `70 → 35`
+    - "Landward Fortifications" `70 → 35`
+    - "Peninsular War" `70 → 35`
+    - "Hold Hong Kong" `70 → 35`
+    - "Air Defenses" `70 → 35`
+    - "Steady as She Goes" `70 → 35`
+    - "Secure Iraq" `70 → 7`
+    - "Secure Iran" `70 → 7`
 - Indian Independence focus from UK focus tree removed
 - UK's Imperial Conference focus no longer has autonomy prerequisites
 
 #### Japan
 - "Secure China" focus has been removed
-- "Supremacy of Technology" spirit's infantry research has been buffed +5% -> +10%
+- "Supremacy of Technology" spirit's infantry research has been buffed `+5% → +10%`
 - "Strengthen the Divine Wind" no longer requires Jet technology
 - "Alliance With Siam" now annexes Siam if it is AI
-- "Chinese Resources" focus is available if any country in faction with Japan controls the required states
-- "Agility Focus" now removes "Duplicate Research Efforts" spirit
-- "Unified Fighter Development" no longer removes "Duplicate Research Efforts" spirit
-- "Unified Fighter Development" now gives a 100% research boost for fighter models AND heavy fighter models
-- "State Shintoism" spirit now gives +20% attack & defence bonus on core territory
-- "Militarism" spirit now gives +15% building speed for military factories & dockyards
-- "Zaibatsus" spirit no longer has +5% consumer goods debuff
-- "Tora Tora Tora" spirit is added once Japan declares war on Allies
+- "Chinese Resources" focus is available if any country in a faction with Japan controls the required states
+- "Agility Focus" now removes the "Duplicate Research Efforts" spirit
+- "Unified Fighter Development" no longer removes the "Duplicate Research Efforts" spirit
+- "Unified Fighter Development" now gives a `100%` research boost for fighter models AND heavy fighter models
+- "State Shintoism" spirit now gives a `+20%` attack & defense bonus on core territory
+- "Militarism" spirit now gives `+15%` building speed for military factories & dockyards
+- "Zaibatsus" spirit no longer has `+5%` consumer goods debuff
+- "Tora Tora Tora" spirit is added once Japan declares war on the Allies
 - Added decision to declare war on Allies
 - "Secure the Philippines" focus has been removed
 - "Strike On The Southern Resource Area" focus has been removed
-
 
 #### Army Spirit
 #####  20 XP
