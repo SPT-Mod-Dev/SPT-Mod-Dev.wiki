@@ -311,19 +311,43 @@
     - Added `+15%` CAS damage reduction
 
 #### Air Spirit
-##### 20 XP
-- Dive Bombing - +5% → +25% cas research speed, added +25% naval bomber research speedm
-- Material Destruction - +5% → +25% tactical bomber research speed
-- Industrial Destruction - +5% → +25% strategic bomber research speed, added +25% tactical bomber research speed
+##### Spirit of the Air Force
+- Dive Bombing:
+    - Increased CAS research speed `+5% → +25%`
+    - Added `+25%` naval bomber research speed
+- Material Destruction added tactical bomber research speed `+5% → +25%`
+- Industrial Destruction:
+    - Increased strategic bomber research speed `+5% → +25%`
+    - Added `+25%` tactical bomber research speed
 
-##### 50 XP
-- Battlefield Air Interdiction - removed +5% ground attack,removed +5% escort efficiency, added  +20% organization damage to divisions from CAS
-- Centralized Control - +10% → +20% fighter detection, +10% → 5% air mission efficiency
-- Home Defence - added +15% air home defence factor, added +10% damage reduction against CAS, added +10% air defense, removed +50% ace effectiveness
-- Veteran Air Instructors - added +25% ace generation chance, -25% → -50% air xp loss when ace killed
-- Steel Wings, Steel Hearts - -33% → -50% untrained pilot penalty, added +20% air home defence factor, added +10% ace generation chance, added +15% damage reduction against CAS, added +10% air defense
-- Air Power Projection - +10% → +25% air power projection factor, added +25% air range
-- Continuous Strike - added +25% organization damage to divisions from CAS, added +25% ground attack
+##### Spirit of Air Force Command
+- Battlefield Air Interdiction:
+    - Removed `+5%` ground attack
+    - Removed `+5%` escort efficiency
+    - Added `+20%` organization damage to divisions from CAS
+- Centralized Control:
+    - Increased fighter detection `+10% → +20%`
+    - Decreased air mission efficiency `+10% → 5%`
+- Home Defence:
+    - Added `+15%` air home defense factor
+    - Added `+10%` damage reduction against CAS
+    - Added `+10%` air defense
+    - Removed `+50%` ace effectiveness
+- Veteran Air Instructors:
+    - Added `+25%` ace generation chance
+    - Decreased air XP loss when ace killed `-25% → -50%`
+- Steel Wings, Steel Hearts:
+    - Decreased untrained pilot penalty `-33% → -50%`
+    - Added `+20%` air home defense factor
+    - Added `+10%` ace generation chance
+    - Added `+15%` damage reduction against CAS
+    - Added `+10%` air defense
+- Air Power Projection:
+    - Increased air power projection factor `+10% → +25%`
+    - Added `+25%` air range
+- Continuous Strike:
+    - Added `+25%` organization damage to divisions from CAS
+    - Added `+25%` ground attack
 
 #### Navy Spirit
 ##### 20 XP
