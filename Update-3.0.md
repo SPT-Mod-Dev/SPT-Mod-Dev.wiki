@@ -31,11 +31,13 @@
 - Removed Blueprint Stealing operations
 - Removed Blueprint Stealing upgrade
 - Removed No Garrison occupation law
-- Last stand and force attack org loss -100% -> -90%
+- Last stand and force attack org loss reduced `-100% → -90%`
 - Designing ships no longer costs naval xp
-- Naval fuel tank IC cost +5% -> +25% of total IC
+- Extra fuel tank IC cost increased `+5% → +25%` of total IC
+- Added new Loading Screens
 - Added continuous focus which gives 1000 manpower a week
 - Merged starting navies of majors
+- Incorporated the Modifier Icons mod
 
 #### Australia
 - Support appeasement focus gives a silent workhorse for free
