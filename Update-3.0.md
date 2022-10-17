@@ -437,63 +437,262 @@
     - Decreased armor per level `+8.5% → +5%`
     - Removed `+1.25` breakthrough per level
 ##### Engines
-- Gasoline engine - +1 → +1.5 ic cost, +2 → +3 fuel consumption, +0.5 → +1 max speed, +15% → +20% max speed, -10% reliability
-- Diesel engine - +2 → +1.5 fuel consumption, +25% → +15% reliability
-- Petrol engine - -50% → -25% reliability, 2 → 5 breakthrough and defense, +15% → +25% breakthrough and defense, +15% → +20% → ic cost,
-- Turbine engine - +3 → +2 ic, +4 → +5 fuel consumption, +0.5 → +2 max speed, +25% → +40% max speed
+- Gasoline engine:
+    - Increased IC cost `+1 → +1.5`
+    - Increased fuel consumption `+2 → +3`
+    - Increased max speed `+0.5 → +1`
+    - Increased max speed factor `+15% → +20%`
+    - Added `-10%` reliability
+- Diesel engine:
+    - Decreased fuel consumption `+2 → +1.5`
+    - Decreased reliability `+25% → +15%`
+- Petrol-Electric engine:
+    - Increased reliability `-50% → -25%`
+    - Increased breakthrough `2 → 5`
+    - Increased defense `2 → 5`
+    - Increased breakthrough factor `+15% → +25%`
+    - Increased defense factor `+15% → +25%`
+    - Increased IC cost factor `+15% → +20%`
+- Gas turbine engine:
+    - Decreased IC cost `+3 → +2`
+    - Increased fuel consumption `+4 → +5`
+    - Increased max speed `+0.5 → +2`
+    - Increased max speed factor `+25% → +40%`
 ##### Armour
-- Riveted armour - removed -20% ic cost
-- Welded armour - +2 → +3 breakthrough and defense, added +10% build cost, +40% → +25% armour value
+- Riveted armour removed `-20%` IC cost
+- Welded armour:
+    - Increased breakthrough `+2 → +3`
+    - Increased defense `+2 → +3`
+    - Added `+10%` build cost
+    - Decreased armor value `+40% → +25%`
 ##### Suspension
-- Bogie suspension - added +0.5 ic cost
-- Interleaved suspension - +1 → +1.5 ic cost, +4 → +10 breakthrough, removed conversion from torsion bar
-- Wheeled suspension - added +50% speed,
-- Half track suspension - added +0.25 build cost, added +25% max speed
+- Bogie suspension added `+0.5` ic cost
+- Interleaved suspension:
+    - Increased IC cost `+1 → +1.5`
+    - Increased breakthrough `+4 → +10`
+    - Removed conversion from torsion bar
+- Wheeled suspension added `+50%` speed,
+- Half-track suspension:
+    - Added `+0.25` build cost
+    - Added `+25%` max speed factor
 ##### Turrets
-- Light turrets forbid medium, heavy, super armaments and anti tank
-- Light one man turret - added +0.25 max speed
-- Light fixed turret - forbids AA type, removed conversion from light turret
+- Light turrets forbid medium, heavy, super, and anti-tank armaments
+- Light one-man turret added `+0.25` max speed
+- Light fixed turret:
+    - Forbids AA type
+    - Removed conversion from light turret
 - Medium turrets forbid heavy and super armaments
-- Medium one man turret - +1 → +2 ic cost, added +0.1 max speed, removed -25% hard and soft attack
-- Medium two man turret - +1.5 → +2.5 ic cost, added -0.1 max speed
-- Medium three man turret - +2 → +3 ic cost, -0.25 → -0.3 max speed
-- Medium fixed turret - forbids AA type, removed conversion from medium turret
-- Heavy turrets forbid super armaments
-- Heavy two man turret - added -0.4 max speed, added +5% soft and hard attack
-- Heavy three man turret - -0.25 → -0.5 max speed, added +10% soft and hard attack
-- Heavy turret - forbids AA type, removed conversion from heavy turret
-- Super heavy three man turret - +10 → +12 ic cost, -0.2 → -0.5 max speed, +24 → +35 breakthrough, -10% → +15% hard attack, added +15%hard attack
-- Super heavy four man turret - +12 → +10 ic cost, -0.5 → -0.2 max speed, +35 → +24 breakthrough, added +20% soft and hard attack
-- Modern turret - added +15% soft and hard attack
+- Medium one-man turret:
+    - Increased IC cost `+1 → +2`
+    - Added `+0.1` max speed
+    - Removed `-25%` hard and soft attack
+- Medium two-man turret:
+    - Increased IC cost `+1.5 → +2.5`
+    - Added `-0.1` max speed
+- Medium three-man turret:
+    - Increased IC cost `+2 → +3`
+    - Decreased max speed `-0.25 → -0.3`
+- Medium fixed turret:
+    - Forbids AA type
+    - Removed conversion from medium turret
+- Heavy turrets:
+    - Forbids super armaments
+    - Forbids AA type
+    - Removed conversion from heavy turret
+- Heavy two-man turret:
+    - Added `-0.4` max speed
+    - Added `+5%` soft and hard attack
+- Heavy three-man turret:
+    - Decreased max speed `-0.25 → -0.5`
+    - Added `+10%` soft and hard attack
+- Super heavy three-man turret:
+    - Increased IC cost `+10 → +12`
+    - Decreased max speed `-0.2 → -0.5`
+    - Increased breakthrough `+24 → +35`
+    - Increased hard attack `-10% → +15%`
+- Super heavy four-man turret:
+    - Decreased IC cost `+12 → +10`
+    - Increased max speed `-0.5 → -0.2`
+    - Decreased breakthrough `+35 → +24`
+    - Added `+20%` soft and hard attack
+- Modern turret added `+15%` soft and hard attack
 ##### Cannons
-- Heavy MG - +5 → +12 soft attack, +2 → +1 hard attack, removed build cost, +10 → +7.5 piercing, added +6 breakthrough, +0.5 → +1conversion cost
-- Flamethrower - +5 → +20 soft attack, +0.5 → +1 conversion cost
-- Auto cannon - +15 → +24 soft attack, +5 → +2 hard attack, +20 → +15 piercing,  added +2 breakthrough, added +1 steel, +1.5 → +3conversion cost
-- Auto cannon 2 - +20 → +36 soft attack, +7 → +5 hard attack, +35 → +30 piercing,  added +18 breakthrough, added +2 steel, -0.1 → -0.2max speedm -10% - -15% reliability, +2 → +3.5 conversion cost
-- Anti air cannon - +16 → +20 air attack,  +2 → +4 conversion cost
-- Anti air cannon 2 - +32 → +40 air attack,  +3 → +5 conversion cost, -10% → -15% reliability, removed +2 steel
-- Anti air cannon 3 - +43 → +53 air attack,  +4 → +6 conversion cost, -10% → -20% reliability, removed +3 steel, added +1 chromium
-- Small cannon - +10 → +12.5 soft attack, +6 → +10 hard attack, +25 → +30 piercing, +1.5 → +0.75 ic cost, -0.15 → -0.1 max speed
-- Small cannon 2 - +15 → +19 soft attack, +15 → +10 hard attack, +50 → +30 piercing, +3 → +1.5 ic cost, -20% → -15% max speed, -10%→ -15% reliability, +3 → +5 conversion cost
-- Close support gun - +25 → +38.5 soft attack, added +9.5 breakthrough, -0.2 → -0.3 max speed, -10% → 15% reliability, +4 → +5conversion cost, removed steel and added +1 tungsten
-- Medium cannon - +20 → +22.5 soft attack, +60 → +45 piercing, removed +2 breakthrough, +3 → +5 conversion, removed steel, +1 → +2tungsten
-- Medium cannon 2 - +32 → +25.5 soft attack, +20 → +16.5 hard attack, +90 → +68 piercing, removed +4 breakthrough, +4 → +5 conversion,removed steel, +1 → +3 tungsten, -15% → -20% reliability
-- Medium howitzer - +35 → +45 soft attack, +1 → +3 hard attack, removed -2 breakthrough, +4 → +6 conversion cost, removed steel, +1 →+2 tungsten, added +1 chromium
-- Medium howitzer 2 - +45 → +51 soft attack, +2 → +6 hard attack, removed -2 breakthrough, -20% → -25% reliability, +5.5 → +7.5conversion cost, removed steel, +1 → +3 tungsten, +1 → +2 chromium,
-- Rocket launcher - +35 → +66.5 soft attack, -10% → -20% reliability, removed -4 breakthrough, +5 → +4.5 conversion cost, +2 → +3tungsten
-- High velocity cannon - +10 → +12.5 soft attack, +26 → +20 hard attack, +68 → +90 piercing, -5% → -10% reliability, +3 → +4conversion cost, +2 → +1 steel
-- High velocity cannon 2 - +20 → +15 soft attack, +35 → +22 hard attack, +125 → +135 piercing, -17.5% → -15% reliability, -0.3 → -0.2max speed, +5 → +7 conversion cost, +2 → +1 steel, +2 → +3 tungsten
-- High velocity cannon 3 - +25 → +17 soft attack, +45 → +40 hard attack, +200 → +188 piercing, -0.4 → -0.3 max speed, +7 → +9conversion cost, +3 → +1 steel, +2 → +4 tungsten
-- Heavy cannon - +20 → +31 soft attack, +20 → +25 hard attack, +90 → +60 piercing, +6 → +7.5 conversion cost, +1 → +2 chromium,removed +2 steel
-- Heavy cannon 2 - +25 → +37.5 soft attack, +35 → +27.5 hard attack, +125 → +90 piercing, -25% → -30% reliability, +7 → +9 conversioncost, +1 → +2 chromium, removed +2 steel
-- Heavy cannon 3 - +30 → +42.5 soft attack, +40 → +37.5 hard attack, +170 → +125 piercing, -30% → -35% reliability, +8 → +11conversion cost, +1 → +2 chromium, removed +3 steel
-- Heavy howitzer - +55 → +68 soft attack, +2 → +6 hard attack, removed -4 breakthrough, conversion cost 7 → 8, +1 → +2 tungsten, +1 →+3 chromium, removed +3 steel
-- Super heavt cannon → +35 → +51 soft attack, +225 → +188 piercing attack, -35% reliability → -40% reliability, +5 → +3 tungsten, +2→ +4 chromium
+- Heavy MG:
+    - Increased soft attack `+5 → +12`
+    - Decreased hard attack `+2 → +1`
+    - Removed build cost
+    - Decreased piercing `+10 → +7.5`
+    - Added `+6` breakthrough
+    - Increased conversion cost `+0.5 → +1`
+- Flamethrower:
+    - Increased soft attack `+5 → +20`
+    - Increased conversion cost `+0.5 → +1`
+- Auto-cannon:
+    - Increased soft attack `+15 → +24`
+    - Decreased hard attack `+5 → +2`
+    - Decreased piercing `+20 → +15`
+    - Added `+2` breakthrough
+    - Added `+1` steel
+    - Increased conversion cost `+1.5 → +3`
+- Auto-cannon 2:
+    - Increased soft attack `+20 → +36`
+    - Decreased hard attack `+7 → +5`
+    - Decreased piercing `+35 → +30`
+    - Added `+18` breakthrough
+    - Added `+2` steel
+    - Decreased max speed `-0.1 → -0.2`
+    - Decreased reliability `-10% - -15%`
+    - Increased conversion cost `+2 → +3.5`
+- Anti-air cannon:
+    - Increased air attack `+16 → +20`
+    - Increased conversion cost `+2 → +4`
+- Anti-air cannon 2:
+    - Increased air attack `+32 → +40`
+    - Increased conversion cost `+3 → +5`
+    - Decreased reliability `-10% → -15%`
+    - Removed `+2` steel
+- Anti-air cannon 3:
+    - Increased air attack `+43 → +53`
+    - Increased conversion cost `+4 → +6`
+    - Decreased reliability `-10% → -20%`
+    - Removed `+3` steel
+    - Added `+1` chromium
+- Small cannon: 
+    - Increased soft attack `+10 → +12.5`
+    - Increased hard attack `+6 → +10`
+    - Increased piercing `+25 → +30`
+    - Decreased IC cost `+1.5 → +0.75`
+    - Increased max speed `-0.15 → -0.1`
+- Small cannon 2:
+    - Increased soft attack `+15 → +19`
+    - Decreased hard attack `+15 → +10`
+    - Decreased piercing `+50 → +30`
+    - Decreased IC cost `+3 → +1.5`
+    - Increased max speed factor `-20% → -15%`
+    - Decreased reliability `-10%→ -15%`
+    - Increased conversion cost `+3 → +5`
+- Close support gun:
+    - Increased soft attack `+25 → +38.5`
+    - Added `+9.5` breakthrough
+    - Decreased max speed `-0.2 → -0.3`
+    - Decreased reliability `-10% → 15%`
+    - Increased conversion cost `+4 → +5`
+    - Replaced `+1` steel cost with `+1` tungsten cost
+- Medium cannon:
+    - Increased soft attack `+20 → +22.5`
+    - Decreased piercing `+60 → +45`
+    - Removed `+2` breakthrough
+    - Increased conversion cost `+3 → +5`
+    - Removed steel cost
+    - Increased tungsten cost `+1 → +2`
+- Medium cannon 2:
+    - Decreased soft attack `+32 → +25.5`
+    - Decreased hard attack `+20 → +16.5`
+    - Decreased piercing `+90 → +68`
+    - Removed `+4` breakthrough
+    - Increased conversion cost `+4 → +5`
+    - Removed steel cost
+    - Increased tungsten cost `+1 → +3`
+    - Decreased reliability `-15% → -20%`
+- Medium howitzer:
+    - Increased soft attack `+35 → +45`
+    - Increased hard attack `+1 → +3`
+    - Removed `-2` breakthrough
+    - Increased conversion cost `+4 → +6`
+    - Removed steel cost
+    - Increased tungsten cost `+1 → +2`
+    - Added `+1` chromium cost
+- Medium howitzer 2:
+    - Increased soft attack `+45 → +51`
+    - Increased hard attack `+2 → +6`
+    - Removed `-2` breakthrough
+    - Decreased reliability `-20% → -25%`
+    - Increased conversion cost `+5.5 → +7.5`
+    - Removed steel cost
+    - Increased tungsten cost `+1 → +3`
+    - Increased chromium cost `+1 → +2`
+- Rocket launcher:
+    - Increased soft attack `+35 → +66.5`
+    - Decreased reliability `-10% → -20%`
+    - Removed `-4` breakthrough
+    - Reduced conversion cost `+5 → +4.5`
+    - Increased tungsten cost `+2 → +3`
+- High-velocity cannon:
+    - Increased soft attack `+10 → +12.5`
+    - Decreased hard attack `+26 → +20`
+    - Increased piercing `+68 → +90`
+    - Decreased reliability `-5% → -10%`
+    - Increased conversion cost `+3 → +4`
+    - Decreased steel cost `+2 → +1`
+- High-velocity cannon 2:
+    - Decreased soft attack `+20 → +15`
+    - Decreased hard attack `+35 → +22`
+    - Increased piercing `+125 → +135`
+    - Increased reliability `-17.5% → -15%`
+    - Increased max speed `-0.3 → -0.2`
+    - Increased conversion cost `+5 → +7`
+    - Decreased steel cost `+2 → +1`
+    - Increased tungsten cost `+2 → +3`
+- High-velocity cannon 3:
+    - Decreased soft attack `+25 → +17`
+    - Decreased hard attack `+45 → +40`
+    - Decreased piercing `+200 → +188`
+    - Increased max speed `-0.4 → -0.3`
+    - Increased conversion cost `+7 → +9`
+    - Decreased steel cost `+3 → +1`
+    - Increased tungsten cost `+2 → +4`
+- Heavy cannon:
+    - Increased soft attack `+20 → +31`
+    - Increased hard attack `+20 → +25`
+    - Decreased piercing `+90 → +60`
+    - Increased conversion cost `+6 → +7.5`
+    - Increased chromium cost `+1 → +2`
+    - Removed `+2` steel cost
+- Heavy cannon 2:
+    - Increased soft attack `+25 → +37.5`
+    - Decreased hard attack `+35 → +27.5` 
+    - Decreased piercing `+125 → +90`
+    - Decreased reliability `-25% → -30%`
+    - Increased conversion cost `+7 → +9`
+    - Increased chromium cost `+1 → +2`
+    - Removed `+2` steel cost
+- Heavy cannon 3:
+    - Increased soft attack `+30 → +42.5`
+    - Decreased hard attack `+40 → +37.5`
+    - Decreased piercing `+170 → +125`
+    - Decreased reliability `-30% → -35%`
+    - Increased conversion cost `+8 → +11`
+    - Increased chromium cost `+1 → +2`
+    - Removed `+3` steel cost
+- Heavy howitzer:
+    - Increased soft attack `+55 → +68`
+    - Increased hard attack `+2 → +6`
+    - Removed `-4` breakthrough
+    - Increased conversion cost `7 → 8`
+    - Increased tungsten cost `+1 → +2`
+    - Increased chromium cost `+1 → +3`
+    - Removed `+3` steel
+- Super heavt cannon:
+    - Increased soft attack `+35 → +51`
+    - Decreased piercing `+225 → +188`
+    - Decreased reliability `-35% → -40%`
+    - Decreased tungsten cost `+5 → +3`
+    - Increased chromium cost `+2 → +4`
 ##### Modules
-- Radio - +15% → +25% breakthrough
-- Radio 2 - +30% → +50% breakthroughm, +45% → +50% defense
-- Radio 3 - +45% → +76 breakthroughm, +65% → +75% defense
-- Secondary hmg - +1 → +2 ic cost, +3 → +5 soft attack, +1 → +2 hard attack, removed +1 breakthrough, added +3 defense, -5% → -7.5%reliability
+- Radio increased breakthrough `+15% → +25%`
+- Radio 2:
+    - Increased breakthrough `+30% → +50%`
+    - Increased defense `+45% → +50%`
+- Radio 3:
+    - Increased breakthrough `+45% → +76%`
+    - Increased defense `+65% → +75%`
+- Secondary Heavy MG:
+    - Increased IC cost `+1 → +2`
+    - Increased soft attack `+3 → +5`
+    - Increased hard attack `+1 → +2`
+    - Removed `+1` breakthrough
+    - Added `+3` defense
+    - Reduced reliability `-5% → -7.5%`
 - Secondary small cannon - +3 → +6 hard attack, +2 → +4 ic cost, -0.25 → -0.3 max speed, -10% → -15% reliability, removed 2breakthrough, -5% → -10% armour
 - Sloped armour - +10 → +1 xp cost
 - Stabiliser - +2 → +2.5 ic cost, +5 → +7.5 breakthrough, added +3 soft and hard attack
