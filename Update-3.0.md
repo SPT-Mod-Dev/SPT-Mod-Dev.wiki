@@ -40,26 +40,34 @@
 - Incorporated the Modifier Icons mod
 
 #### Australia
-- Support appeasement focus gives a silent workhorse for free
-- Citizen Military Forces focus ups your conscription by 1
+- "Support the Policy of Appeasement" focus gives a silent workhorse for free
+- "Citizen Military Forces focus" ups your conscription by `1`
 - You can now annex New Zealand if it's AI via decision
 - Australia can now go free with the "Fight, Work or Perish" focus
 
 #### Canada
-- Crown corporations gives you a captain of industry instead of just unlocking one
-- Some focuses have been reduced from 70 to 35 days
-- Slight buffs to some focuses:
-    - War bonds -3% -> -5% consumber goods
-    - Resources mobilisation act %2 -> 5% factory output
-    - Bits and peaces -> %2 -> 5% factory output
+- "Crown Corporations" focus gives you a captain of industry instead of just unlocking one
+- Some focus days have been reduced:
+  - "Crown Corporations" `70 → 35`
+  - "Canadian Pacific Railway" `70 → 35`
+  - "Maritime Colonial Railway" `70 → 35`
+  - "Camp X" `70 → 35`
+- "Imperial Oil" focus oil reward increased `14 → 28`
+- Slight buffs to some spirits:
+    - "War Bonds" consumer goods increased `-3% → -5%`
+    - "Resources Mobilisation Act" factory output increased `2% → 5%`
+    - "Bits and Peaces Program" factory output increased `2% → 5%`
 
 #### New Zealand
-- Slight buffs to some focuses:
-    - First labour goverment 2% -> 5% buffs
-    - NZL manpower act 7% -> 10% recruitable factor
-    - New zealand steel 10 -> 24 steel added
-    - Taranki oil 5 -> 12 oil added
-- 2NZEF focus ups your conscription by 1 now along with the vanilla buff it gives
+- Slight buffs to some spirits:
+    - "First labor government" consumer goods increased `-2% → -5%`
+    - "First labor government" efficiency growth increased `2% → 5%`
+    - "First labor government" factory output increased `2% → 5%`
+    - "New Zealand Manpower Act" recruitable population factor increased `7% → 10%`
+- Slight buff to some focuses:
+    - "New Zealand Steel" steel reward increased `10 → 24`
+    - "Taranaki Oil` oil reward increased `5 → 12`
+    - 2NZEF focus ups your conscription by `1` now along with the vanilla buff it gives
 
 #### South Africa
 - Slight buffs to some focuses:
