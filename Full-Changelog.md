@@ -1,6 +1,6 @@
 # Saving Private Tryin' Historical MP Full Changelog
 ***
-### 3.1.0 - Pacific Front Update
+### 3.1.2 - Performance Addition
 
 - XP cap increased `500 → 1000`
 - Division template XP cost removed:
@@ -39,6 +39,10 @@
 - Added continuous focus which gives 1000 manpower a week
 - Merged starting navies of majors
 - Incorporated the Modifier Icons mod
+- Incorporated Spot Optimization mod
+- Added 2 console commands:
+    - SPT_Remove_Pacific_Front
+    - SPT_Activate_Pacifc_Front
 
 #### Australia
 - "Support the Policy of Appeasement" focus gives a silent workhorse for free
@@ -122,18 +126,21 @@
     - "Synthetic Industry" `70 → 35`
     - "War Games" `70 → 35`
     - "Theoretical Air Efforts" `70 → 35`
-- "Claim Overlordship Over Slovakia" can be done if Slovakia exists
-- "Claim Overlordship Over Slovakia" gives Hungary Slovakia as cores only if Germany agrees
+- "Claim Overlordship Over Slovakia" focus change:
+    - Can be done if Slovakia exists
+    - Gives Hungary Slovakia as cores only if Germany agrees
+    - "At peace with Hungary" prerequisite replaced with "In faction with Hungary"
+    - Removed manpower requirement
 - "Strengthen the Fascists" spirit daily fascism has been increased `+0.03 → +0.05`
+- Some focuses were removed:
+    - "Demand Transylvania"
+    - "Demand Southern Slovakia"
+    - "Demand Vojvodina"
+    - "Proclaim Greater Hungary"
 
 #### China
 - Sinkiang, Xibei San Ma, Communist China, Shanxi, Yunnan, Guangxi Clique has been annexed and cored into China
 - China has been renamed to Chinese United Front
-
-#### Argentina
-- Uruguay has been annexed and cored into Argentina
-- Added decision and corresponding event chain for Argentina requesting Falkland Islands from UK
-- Set game rule to not be able to join factions
 
 #### Trade Federations
 - Cuba, Haiti, Dominican Republic, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica, Panama, Colombia, Venezuela, Ecuador, Peru, Bolivia, Chile & Paraguay has been merged into American Trade Federation (Neutral Trade Nation)
