@@ -1,6 +1,6 @@
 # Saving Private Tryin' Historical MP Full Changelog
 ***
-### 3.1.2 - Performance Addition
+### 3.1.4 - Small designer tweaks
 
 - XP cap increased `500 → 1000`
 - Division template XP cost removed:
@@ -34,6 +34,8 @@
 - Removed No Garrison occupation law
 - Last stand and force attack org loss reduced `-100% → -90%`
 - Designing ships no longer costs naval xp
+- Designing tanks no longer costs naval xp
+- Designing planes no longer costs naval xp
 - Extra fuel tank IC cost increased `+5% → +25%` of total IC
 - Added new Loading Screens
 - Added continuous focus which gives 1000 manpower a week
@@ -767,6 +769,8 @@
 - Additional machine guns
     - Decreased defense `+2 → +1`
     - Increased IC cost `+0.5 → +0.75`
+- Extra Ammo Storage:
+    - Capped module limit to `1`
 
 #### Pacific Front
 - Added a balance of power mechanic to the pacific front similar to the previous system.
