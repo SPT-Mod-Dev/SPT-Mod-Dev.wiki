@@ -1,6 +1,6 @@
 # Saving Private Tryin' Historical MP Full Changelog
 ***
-### 3.2.0 - Mediterranean Front Update
+### 3.2.1 - Tungsten Update
 
 - XP cap increased `500 → 1000`
 - Division template XP cost removed:
@@ -136,15 +136,19 @@
     - "Theoretical Air Efforts" `70 → 35`
 - "Claim Overlordship Over Slovakia" focus change:
     - Can be done if Slovakia exists
-    - Gives Hungary Slovakia as cores only if Germany agrees
     - "At peace with Hungary" prerequisite replaced with "In faction with Hungary"
     - Removed manpower requirement
+    - Reduced focus days `70` → `35`
 - "Strengthen the Fascists" spirit daily fascism has been increased `+0.03 → +0.05`
 - Some focuses were removed:
     - "Demand Transylvania"
     - "Demand Southern Slovakia"
     - "Demand Vojvodina"
     - "Proclaim Greater Hungary"
+- Added focus "Integrate Slovakia":
+    - Days to complete `35`
+    - Requires "Claim Overlordship Over Slovakia"
+    - Gives cores on Slovakia
 
 #### China
 - Sinkiang, Xibei San Ma, Communist China, Shanxi, Yunnan, Guangxi Clique has been annexed and cored into China
@@ -185,7 +189,10 @@
 - "Buy Time" focus gives the humble appeaser instead of just unlocking it
 - Gets the Free French focus tree upon capitulation
 - "Support the Finns" focus XP reward increased `20 → 100`
-- Added decision "Push into Italy" which removes all the "Home Defence" state modifiers in Italy once the allies have retaken Paris and their land East of the Rhone
+- Added decision "Push into Italy":
+    - Removes all the "Home Defence" state modifiers in Italy once the allies have retaken Paris and their land East of the Rhone
+    - France has to have been capitulated
+    - Available to the UK if France isn't a player
 
 #### Vichy France
 - Removed options to form Vichy France
