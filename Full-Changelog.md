@@ -1,6 +1,6 @@
 # Saving Private Tryin' Historical MP Full Changelog
 ***
-### 3.1.4 - Small designer tweaks
+### 3.2.0 - Mediterranean Front Update
 
 - XP cap increased `500 → 1000`
 - Division template XP cost removed:
