@@ -1,6 +1,6 @@
 # Saving Private Tryin' Historical MP Full Changelog
 ***
-### 3.2.1 - Tungsten Update
+### 3.2.2 - Balancing Update
 
 - XP cap increased `500 → 1000`
 - Division template XP cost removed:
@@ -55,6 +55,7 @@
 - "Citizen Military Forces focus" ups your conscription by `1`
 - You can now annex New Zealand if it's AI via decision
 - Australia can now go free with the "Fight, Work or Perish" focus
+- "CAC Woomera" reduced tech bonuses `2 -> 1`
 
 #### Canada
 - "Crown Corporations" focus gives you a captain of industry instead of just unlocking one
@@ -113,8 +114,11 @@
 - Some focus days have been reduced:
     - "Claim Bessarabia" `70 → 7`
     - "Secure Leningrad" `70 → 7`
-- "Turkey Seizes Control Over the Bosporus" event added war support for the Soviet Union increased `5% → 10%`
+- Some focus days have been increased:
+    - "Infrastructure Effort" `35 → 70`
+    - "Heavy Industry" `35 → 70`
 - Invade Iran focus can only be picked when World War 2 has begun
+- "PC of Mechanical Engineering" `+5%` efficiency cap removed
 
 #### Italy
 - "Prospect For Oil" oil reward increased `8 → 24`
@@ -184,6 +188,7 @@
 - "National Bank" focus now gives "Banco de Mexico" spirit instead of just unlocking it
 - Wargoal option removed from Mexican nationalization of oil events
 - Added event to object to Anschluss
+- Removed option to return Trotsky to the Soviet Union
 
 #### France
 - "Buy Time" focus gives the humble appeaser instead of just unlocking it
@@ -514,6 +519,8 @@
 ##### Turrets
 - Light turrets forbid medium, heavy, super, and anti-tank armaments
 - Light one-man turret added `+0.25` max speed
+- Light two-man turret increased ic cost `+0.75 -> +1`
+- Light three-man turret increased ic cost `+1 -> +1.5`
 - Light fixed turret:
     - Forbids AA type
     - Removed conversion from light turret
@@ -523,10 +530,10 @@
     - Added `+0.1` max speed
     - Removed `-25%` hard and soft attack
 - Medium two-man turret:
-    - Increased IC cost `+1.5 → +2.5`
+    - Increased IC cost `+1.5 → +3`
     - Added `-0.1` max speed
 - Medium three-man turret:
-    - Increased IC cost `+2 → +3`
+    - Increased IC cost `+2 → +4`
     - Decreased max speed `-0.25 → -0.3`
 - Medium fixed turret:
     - Forbids AA type
@@ -536,11 +543,13 @@
     - Forbids AA type
     - Removed conversion from heavy turret
 - Heavy two-man turret:
-    - Added `-0.4` max speed
+    - Added `-0.5` max speed
     - Added `+5%` soft and hard attack
+    - Decreased IC cost `+5 → +4`
 - Heavy three-man turret:
-    - Decreased max speed `-0.25 → -0.5`
+    - Decreased max speed `-0.25 → -1`
     - Added `+10%` soft and hard attack
+    - Decreased IC cost `+5 → +4`
 - Super heavy three-man turret:
     - Increased IC cost `+10 → +12`
     - Decreased max speed `-0.2 → -0.5`
@@ -566,15 +575,15 @@
 - Flamethrower:
     - Increased soft attack `+5 → +20`
     - Increased conversion cost `+0.5 → +1`
-- Auto-cannon:
-    - Increased soft attack `+15 → +24`
+- Auto-cannon 1:
+    - Increased soft attack `+15 → +20`
     - Decreased hard attack `+5 → +2`
     - Decreased piercing `+20 → +15`
     - Added `+2` breakthrough
     - Added `+1` steel
     - Increased conversion cost `+1.5 → +3`
 - Auto-cannon 2:
-    - Increased soft attack `+20 → +36`
+    - Increased soft attack `+20 → +32`
     - Decreased hard attack `+7 → +5`
     - Decreased piercing `+35 → +30`
     - Added `+18` breakthrough
@@ -617,7 +626,7 @@
     - Decreased reliability `-10% → 15%`
     - Increased conversion cost `+4 → +5`
     - Replaced `+1` steel cost with `+1` tungsten cost
-- Medium cannon:
+- Medium cannon 1:
     - Increased soft attack `+20 → +22.5`
     - Decreased piercing `+60 → +45`
     - Removed `+2` breakthrough
@@ -625,7 +634,7 @@
     - Removed steel cost
     - Increased tungsten cost `+1 → +2`
 - Medium cannon 2:
-    - Decreased soft attack `+32 → +25.5`
+    - Decreased soft attack `+32 → +30`
     - Decreased hard attack `+20 → +16.5`
     - Decreased piercing `+90 → +68`
     - Removed `+4` breakthrough
@@ -734,20 +743,21 @@
     - Added `+3` defense
     - Reduced reliability `-5% → -7.5%`
 - Secondary small cannon:
+    - Increased soft attack `+5 -> +7.5`
     - Increased hard attack `+3 → +6`
-    - Increased IC cost `+2 → +4`
     - Decreased max speed `-0.25 → -0.3`
     - Decreased reliability `-10% → -15%`
     - Removed `+2` breakthrough
     - Decreased armor `-5% → -10%`
-- Sloped armour reduced XP cost  `+10 → +1`
+- Sloped armor:
+    - Reduced XP cost  `+10 → +1`
+    - Decreased IC cost multiplier `+10% → +5%`
 - Stabiliser:
     - Increased IC cost `+2 → +2.5`
     - Increased breakthrough `+5 → +7.5`
     - Added `+3` soft attack
     - Added `+3` hard attack
 - Smoke launcher:
-    - Decreased IC cost `+0.5 → +0.25`
     - Increased defense `+2 → +5`
     - Increased breakthrough `+1 → +2`
     - Increased reliability `-10% → -5%`
@@ -772,22 +782,28 @@
     - Added `+5%` hardness
 - Dozer blades: 
     - Increased IC cost `+1 → +1.5`
-    - Added `+2` defense
+    - Added `+10` defense
     - Added `+2.5%` hardness
     - Added `-10%` max speed
+    - Added `10%` breakthrough
 - Autoloader:
-    - Increased IC cost `+2.5 → +3`
+    - Decreased IC cost `+2.5 → +2`
     - Increased breakthrough `+4 → +6`
     - Removed `+4` defense
-    - Added `+25%` soft attack
-    - Added `+25%` hard attack
+    - Added `+15%` soft attack
+    - Added `+15%` hard attack
 - Easy maintenance:
     - Increased reliability `+10% → +20%`
+    - Increased IC cost `0 → +1`
 - Additional machine guns
     - Decreased defense `+2 → +1`
-    - Increased IC cost `+0.5 → +0.75`
 - Extra Ammo Storage:
     - Capped module limit to `1`
+##### Chasis:
+- Heavy 1:
+    - Increased IC cost `+12.8 -> +20`
+- Heavy 2:
+    - Increase IC cost `+12.8 -> +20`
 
 #### Pacific Front
 - Added a balance of power mechanic to the pacific front similar to the previous system.
